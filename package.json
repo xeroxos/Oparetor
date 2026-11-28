@@ -12,10 +12,4 @@
   "devDependencies": {
     "prettier": "^3.8.3",
     "typescript": "~5.9.3"
-  },
-  "optionalDependencies": {
-    "@rollup/rollup-android-arm64": "4.60.3",
-    "@tailwindcss/oxide-android-arm64": "4.3.0",
-    "lightningcss-android-arm64": "1.32.0"
   }
-}
