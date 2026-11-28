@@ -1,0 +1,19 @@
+{
+  "framework": null,
+  "buildCommand": "",
+  "outputDirectory": "public",
+  "rewrites": [
+    {
+      "source": "/api/healthz",
+      "destination": "/api/health"
+    },
+    {
+      "source": "/api/fb/:path*",
+      "destination": "/api/disabled"
+    },
+    {
+      "source": "/api/admin/:path*",
+      "destination": "/api/disabled"
+    }
+  ]
+}
