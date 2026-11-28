@@ -1,0 +1,5 @@
+{
+  "framework": "express",
+  "buildCommand": "",
+  "installCommand": "pnpm install --frozen-lockfile"
+}
